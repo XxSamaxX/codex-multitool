@@ -28,8 +28,8 @@ A hands-free desktop assistant that combines computer vision, speech and early L
 ## Running it
 
 ```bash
-git clone https://github.com/XxSamaxX/xxxCODEXxxxV1
-cd xxxCODEXxxxV1
+git clone https://github.com/XxSamaxX/codex-multitool
+cd codex-multitool
 pip install -r requirements.txt   # see note below
 python main.py
 ```
